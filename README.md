@@ -4,7 +4,7 @@
 
 Le cuentas tu día a una nota de Obsidian. La IA lo ordena, lo conecta y cada domingo te devuelve una revisión: qué has hecho bien, a quién deberías escribir, qué idea tenías olvidada y qué puedes hacer la semana que viene.
 
-### [⬇ Descargar el vault](https://github.com/information-to-knowledge/itk-wikime/releases/latest/download/wikiyo-vault.zip)
+### [⬇ Descargar el vault](https://github.com/information-to-knowledge/itk-wikime/releases/tag/v1.0.0)
 
 ![Ejemplo de revisión semanal: fotos de la semana, logros, recordatorios de personas y tareas propuestas](img/revision.png)
 
@@ -39,7 +39,7 @@ La revisión **mensual** añade cómo evolucionas y el álbum del mes. La **anua
 
 Necesitas [Obsidian](https://obsidian.md) y [Claude Code](https://code.claude.com/docs).
 
-1. [Descarga el vault](https://github.com/information-to-knowledge/itk-wikime/releases/latest/download/wikiyo-vault.zip) y descomprímelo donde quieras.
+1. [Descarga el vault](https://github.com/information-to-knowledge/itk-wikime/releases/tag/v1.0.0) y descomprímelo donde quieras.
 2. En Obsidian: *Abrir carpeta como vault* y elige la carpeta.
 3. Abre Claude Code en esa misma carpeta y escribe `/empezar`.
 
