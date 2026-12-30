@@ -1,0 +1,1 @@
+Lee `CLAUDE.md` y sigue sus reglas. Los comandos `/empezar`, `/procesar`, `/revisar` y `/cuidar` están en `.claude/skills/<nombre>/SKILL.md`: cuando la persona pida uno, abre su archivo y sigue los pasos.
